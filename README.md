@@ -6,4 +6,4 @@ This code is licensed for non-commercial research purpose only.
 
 ## Contact
 
-For any questions, please contact me via e-mail: rankeyi@stu.xhu.edu.cn.
+For any questions, please contact me via e-mail: rankeyi@stu.xhu.edu.cn or rankeyi1216@gmail.com.
