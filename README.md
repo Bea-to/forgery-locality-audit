@@ -1,4 +1,4 @@
-# A Sham-Calibrated Interpretation Method for Reliable Image Forgery Locality Audits
+# A Sham-Calibrated Regional Sensitivity Audit for Image Forgery Detectors
 
 The code will be made publicly available once the paper is accepted.
 
